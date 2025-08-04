@@ -1,0 +1,33 @@
+[project]
+name = "bioinspy"
+version = "0.1.0"
+description = "This package provides example implementations of bio-inspired algorithms aimed at beginners in the topic (like me)."
+readme = "README.md"
+authors = [
+    { name = "Angel Contreras", email = "zS23022169@estudiantes.uv.mx" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "marimo>=0.14.6",
+    "numpy>=2.3.1",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.12.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff.lint]
+select = [
+    "E",  # pycodestyle errors
+    "W",  # pycodestyle warnings
+    "F",  # pyflakes
+    "I",  # isort
+    "B",  # flake8-bugbear
+    "C4",  # flake8-comprehensions
+    "UP",  # pyupgrade
+]
