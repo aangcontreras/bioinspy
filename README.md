@@ -26,7 +26,7 @@ En caso de querer descargar el repositorio y ejecutarlo en local, se debe seguir
 1. Descargar o clonar el repositorio
 
 ```sh
-git clone
+git clone https://github.com/aangcontreras/bioinspy.git
 cd bioinspy
 ```
 
@@ -36,7 +36,7 @@ cd bioinspy
 uv sync
 ```
 
-3. Ejecutar _marimo_ con el comando
+3. Ejecutar `marimo` con el comando
 
 ```sh
 uv run marimo run notebooks/<nombre-del-notebook>
